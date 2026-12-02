@@ -1,0 +1,11 @@
+#!/bin/sh
+case "$2" in
+    merge|squash|commit) exit 0 ;;
+esac
+
+prefix=$(python scripts/classify_commit.py) || exit 1
+message=$(cat "$1")
+
+if ! printf '%s' "$message" | grep -Eq '^(whack|unbreak|polish|brainwave|experiment|blueprint|scribble|tune|checkpoint):'; then
+    printf '%s: %s\n' "$prefix" "$message" > "$1"
+fi

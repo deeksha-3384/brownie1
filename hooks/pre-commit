@@ -1,0 +1,4 @@
+#!/bin/sh
+prefix=$(python scripts/classify_commit.py) || exit 1
+echo "[wHACKiest] Analyzing staged changes..."
+echo "[wHACKiest] Detected commit type: $prefix"
