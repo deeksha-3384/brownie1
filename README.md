@@ -9,11 +9,12 @@ classification and personalized documentation.
 
 - CSS
 - GitHub Actions / YAML
+- HTML
 - Python
 
 ## Repository Statistics
 
-- Tracked files: 12
+- Tracked files: 14
 
 ## Project Structure
 
@@ -21,6 +22,8 @@ classification and personalized documentation.
 .github/workflows/readme.yml
 .gitignore
 README.md
+dashboard.html
+dashboard.py
 feature.py
 hooks/pre-commit
 hooks/prepare-commit-msg
@@ -34,6 +37,7 @@ tests/test_classifier.py
 
 ## Recent Development Activity
 
+- polish: Added interactive dashboard
 - tune: Improved application speed
 - whack: Added new functionality
 - polish: Improved application appearance
@@ -46,9 +50,9 @@ tests/test_classifier.py
 
 | Commit Type | Count |
 |---|---:|
+| polish | 2 |
 | tune | 1 |
 | whack | 1 |
-| polish | 1 |
 | scribble | 2 |
 | blueprint | 1 |
 | unbreak | 1 |
