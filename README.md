@@ -18,23 +18,29 @@ classification and personalized documentation.
 
 ```
 .github/workflows/readme.yml
+.gitignore
 README.md
 hooks/pre-commit
 hooks/prepare-commit-msg
-scripts/__pycache__/classify_commit.cpython-314.pyc
+login.py
 scripts/classify_commit.py
 scripts/generate_readme.py
-tests/__pycache__/test_classifier.cpython-314.pyc
 tests/test_classifier.py
 ```
 
 ## Recent Development Activity
 
+- blueprint: Clean repository structure
+- unbreak: Corrected login behavior
+- scribble: Initial brownie challenge implementation
 
 ## Commit Classification Analytics
 
 | Commit Type | Count |
 |---|---:|
+| blueprint | 1 |
+| unbreak | 1 |
+| scribble | 1 |
 
 ## Getting Started
 
